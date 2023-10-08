@@ -20,4 +20,4 @@ Please download the stable pre-release given in the Releases as the master branc
 Thank you to all the contributors for their priceless efforts to make this software better.
 All contributions are currently open for verification.
 
-Copyright ©️ 2023, Himank Deka & Contributors [See COTRIBUTERS]
+By Himank Deka [@dev-hd11]
