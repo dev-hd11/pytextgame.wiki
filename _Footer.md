@@ -1,1 +1,1 @@
-Copyright ©️ 2023 Himank Deka & Contributers [See CONTRIBUTERS]
+Copyright ©️ 2023 Himank Deka
