@@ -10,7 +10,7 @@ PyTextGame is a text-based game development library which can be used to make co
 
 3. The `Room` class in the `pytextgame.components.rooms` is used for creating a room. A 'room' is a particular environment for a stage or a scene of your game. 
 
-More coming soon...
+Documentation will be continued...
 # Current status
 
 The library is currently under development.
