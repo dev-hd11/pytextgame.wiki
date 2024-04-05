@@ -13,11 +13,8 @@ PyTextGame is a text-based game development library which can be used to make co
 Documentation will be continued...
 # Current status
 
-The latest stable version, v1 is available on PyPi.
+The latest stable version, v1 is available on PyPi.<br>
 We reccommend to download using `pip`.
 
-# Message to Contributors
-Thank you to all the contributors for their priceless efforts to make this software better.
-Contributions are not currently accepted.
 
 By Himank Deka [@dev-hd11]
