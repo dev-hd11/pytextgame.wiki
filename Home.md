@@ -17,4 +17,8 @@ The latest stable version, v1 is available on PyPi.<br>
 We reccommend to download using `pip`.
 
 
-By Himank Deka [@dev-hd11]
+
+
+
+
+- **By Himank Deka**.
